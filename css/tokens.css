@@ -1,0 +1,6 @@
+:root{
+  --bg:#030914; --panel:rgba(6,18,38,.82); --line:rgba(56,189,248,.28);
+  --cyan:#22d3ee; --blue:#2f8cff; --text:#dbeafe; --muted:#7c93b5;
+  --critical:#ff3b4e; --high:#ff9f2e; --medium:#3b8bff; --low:#8b98a9;
+  --font:"Segoe UI",system-ui,sans-serif;
+}

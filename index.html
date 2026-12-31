@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SENTINEL</title>
+<link rel="icon" href="assets/logo.jpg">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/layout.css">
+<link rel="stylesheet" href="css/components.css">
+</head>
+<body class="intro">
+<div id="splash"><img src="assets/logo.jpg" alt=""><p>SENTINEL</p></div>
+<header class="topbar">
+  <div class="brand">
+    <img src="assets/logo.jpg" alt="SENTINEL logo">
+    <div><h1>SENTINEL</h1><p>Global Intelligence &amp; Simulation System</p></div>
+  </div>
+  <div class="zones" id="zones" aria-label="World clocks"></div>
+  <div class="status">
+    <span id="net" class="net"></span>
+    <div class="clock"><time id="time"></time><span id="date"></span></div>
+    <button id="bell" aria-expanded="false" aria-controls="notes">Notifications</button>
+  </div>
+  <div id="notes" class="panel popover" hidden><h2>Notification Center</h2><p class="empty">No notifications yet.</p></div>
+</header>
+
+<div id="toasts" aria-live="polite"></div>
+
+<nav class="panel nav" id="nav" aria-label="Categories"></nav>
+
+<main class="stage" id="globe">
+  <p class="globe-error empty" hidden>3D globe could not start. WebGL may be disabled in this browser.</p>
+</main>
+
+<aside class="panel feed">
+  <h2>Live Event Feed</h2>
+  <div id="feed"></div>
+</aside>
+
+<aside class="panel detail" id="detail" aria-label="Event detail" hidden></aside>
+
+<footer class="bottom">
+  <section class="panel"><h2>Timeline</h2><div id="timeline"></div></section>
+</footer>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.188.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.188.0/examples/jsm/"}}</script>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
